@@ -1,0 +1,24 @@
+# MangaVoice Dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Step 2: OCR ---
+easyocr>=1.7.1
+Pillow>=10.0.0
+
+# --- Step 3: LLM (Ollama runs as a separate service, this is just the Python client) ---
+ollama>=0.1.7
+
+# --- Step 4: TTS ---
+# Using Piper TTS — fast, lightweight, Python 3.14 compatible
+# Piper itself is a standalone executable (downloaded in step4_tts.py)
+# piper-tts is the Python wrapper
+piper-tts>=1.2.0
+
+# --- Step 5: Video ---
+moviepy>=1.0.3
+# FFmpeg must be installed separately (see setup.py)
+
+# --- Utilities ---
+tqdm>=4.66.0        # progress bars
+colorama>=0.4.6     # colored terminal output
+pathlib2>=2.3.7     # path utilities (backport safety)
